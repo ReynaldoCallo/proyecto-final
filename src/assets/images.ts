@@ -1,0 +1,17 @@
+export const images = {
+  betanzos: new URL('./images/Betanzos.jpg', import.meta.url).href,
+  casaMoneda: new URL('./images/Casa Nacional de la Moneda.jpg', import.meta.url).href,
+  cerroRico: new URL('./images/Cerro_Rico.jpg', import.meta.url).href,
+  entradaChutillos: new URL('./images/Entrada de Chutillos.jpg', import.meta.url).href,
+  feriaGastronomica: new URL('./images/Feria Gastronomica Potosina.jpg', import.meta.url).href,
+  festivalSalar: new URL('./images/Festival del Salar.jpg', import.meta.url).href,
+  hostalColonial: new URL('./images/Hostal Colonial Potosi.jpg', import.meta.url).href,
+  hotelCayara: new URL('./images/Hotel Museo Cayara.jpg', import.meta.url).href,
+  laCasonaMinera: new URL('./images/La Casona Minera.webp', import.meta.url).href,
+  laguna: new URL('./images/Laguna Colorada.jpg', import.meta.url).href,
+  lodgeSalar: new URL('./images/Lodge Salar Andino.jpg', import.meta.url).href,
+  saboresCerro: new URL('./images/Sabores del Cerro.jpg', import.meta.url).href,
+  uyuni: new URL('./images/Salar de Uyuni.avif', import.meta.url).href,
+  torotoro: new URL('./images/Toro Toro.jpg', import.meta.url).href,
+  uyuniFusion: new URL('./images/Uyuni Fusion.webp', import.meta.url).href,
+};
